@@ -16,6 +16,8 @@ for (const name of [
   "UPSTREAM.json",
   "resource-lock.json",
   "CHANGELOG.md",
+  "PUBLISH-BLOCKER.md",
+  "RELEASE-NOTES.md",
   "CONTRIBUTING.md",
   "CODE_OF_CONDUCT.md",
   "SECURITY.md",
