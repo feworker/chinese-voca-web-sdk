@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a focused improvement
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Problem and desired behavior
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Browser, resource, performance, and licensing constraints
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Existing approaches considered

@@ -1,0 +1,24 @@
+Chinese Voca Web SDK
+Copyright 2026 Chinese Voca Web SDK contributors
+
+The SDK's original source is licensed under Apache-2.0.
+
+This project interoperates with sherpa-onnx (Xiaomi Corporation and contributors,
+Apache-2.0) and Kokoro-82M v1.1-zh (hexgrad and upstream contributors,
+Apache-2.0 as stated in its model card). The model was not trained by this project.
+The exported INT8 model and full voices.bin were provided by k2-fsa/sherpa-onnx.
+
+The optional UI includes React, React DOM, scheduler, class-variance-authority,
+clsx, and tailwind-merge (MIT); lucide-react (ISC, with icon artwork MIT).
+Their license text is in licenses/. UI primitives follow shadcn/ui's public
+MIT-licensed conventions; source adaptations are maintained in ui/components/ui/.
+
+WASM runtime redistribution is pending the exact prebuilt ONNX Runtime's source
+and third-party notices. See licenses/README.md. Reference license texts for
+upstream sherpa runtime dependencies are not a claim that this binary has a
+complete license inventory. Do not include a runtime binary in a release until
+that inventory is resolved.
+
+The Chinese lexicon, language FSTs, espeak data, piper-phonemize, and dictionaries
+are not included in SDK distributions. The Chinese lexicon must be obtained by
+the application owner from upstream and is not covered by the SDK license.

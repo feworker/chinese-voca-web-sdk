@@ -1,0 +1,106 @@
+{
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.100 Electron/45.4.1 Safari/537.36",
+  "tests": [
+    {
+      "name": "load",
+      "ok": true,
+      "elapsedMs": 13651.800000071526
+    },
+    {
+      "name": "real-voice-zf_001",
+      "ok": true,
+      "samples": 15294,
+      "sampleRate": 24000,
+      "elapsedMs": 2813.600000023842,
+      "signature": [
+        -6.29895469117514e-10,
+        -1.1217915485417507e-9,
+        -1.364376167600767e-9,
+        2.335800663999521e-9,
+        8.412448515571214e-10,
+        2.110115193687534e-9,
+        -1.0357076307698776e-9,
+        -2.3519444170005954e-9
+      ]
+    },
+    {
+      "name": "real-voice-zf_002",
+      "ok": true,
+      "samples": 17187,
+      "sampleRate": 24000,
+      "elapsedMs": 2826.5999999046326,
+      "signature": [
+        -5.121654567119549e-7,
+        0.000001324719050899148,
+        0.0000013248711638880195,
+        7.729352091701003e-8,
+        -4.415134213786587e-8,
+        -3.270679371780716e-8,
+        9.181994187201781e-7,
+        8.245757499025785e-7
+      ]
+    },
+    {
+      "name": "real-voice-zm_010",
+      "ok": true,
+      "samples": 14289,
+      "sampleRate": 24000,
+      "elapsedMs": 2435.600000023842,
+      "signature": [
+        -9.021914593176916e-7,
+        3.6006332493343507e-7,
+        0.0000011777524377976079,
+        -1.893665455554583e-7,
+        -3.490830806640588e-7,
+        -5.371446150093107e-7,
+        6.294715717558574e-7,
+        6.714975597787998e-7
+      ]
+    },
+    {
+      "name": "invalid-text",
+      "ok": true,
+      "code": "INVALID_TEXT"
+    },
+    {
+      "name": "invalid-speed",
+      "ok": true,
+      "code": "INVALID_SPEED"
+    },
+    {
+      "name": "invalid-voice",
+      "ok": true,
+      "code": "INVALID_VOICE"
+    },
+    {
+      "name": "concurrent",
+      "ok": true,
+      "code": "BUSY"
+    },
+    {
+      "name": "cancel",
+      "ok": true,
+      "workerTerminated": true
+    },
+    {
+      "name": "reuse-after-cancel",
+      "ok": true,
+      "samples": 17188
+    },
+    {
+      "name": "repeat-load",
+      "ok": true
+    },
+    {
+      "name": "repeat-dispose",
+      "ok": true
+    },
+    {
+      "name": "reload-after-dispose",
+      "ok": true
+    }
+  ],
+  "state": "done",
+  "networkRule": "network route ** --abort after prepareAcceptance; every HTTP request aborted during runAcceptance",
+  "audioPlayback": false
+}

@@ -1,0 +1,41 @@
+{
+  "name": "chinese-voca-web-sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Explicit-resource, browser-local Chinese Kokoro TTS in a WASM Worker",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": {
+      "types": "./dist/sdk.d.ts",
+      "import": "./dist/sdk.js"
+    },
+    "./script": "./dist/sdk.global.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "licenses"
+  ],
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node server.cjs"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "esbuild": "0.25.12",
+    "lucide-react": "0.468.0",
+    "playwright-core": "1.57.0",
+    "prettier": "3.6.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tailwind-merge": "2.6.0",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.9.3"
+  }
+}

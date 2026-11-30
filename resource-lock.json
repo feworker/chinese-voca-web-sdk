@@ -1,0 +1,43 @@
+{
+  "sherpaVersion": "2.0.3",
+  "model": "Kokoro INT8 multilingual v1.1-zh",
+  "sampleRate": 24000,
+  "speakers": 103,
+  "voiceMapping": {
+    "zf_001": 3,
+    "zf_002": 4,
+    "zm_010": 59
+  },
+  "runtime": {
+    "engine.js": {
+      "bytes": 79731,
+      "sha256": "a9751b605d61d8ad944070e153570d17cd139e1177dd819b37a16de4c808885a"
+    },
+    "engine.wasm": {
+      "bytes": 13743323,
+      "sha256": "724ab167ff5d93e1fdcc1744bd78fca3a0aaf94fc2b263ef9ff2ea5116781833"
+    },
+    "bindings.js": {
+      "bytes": 41427,
+      "sha256": "0f66769feeb012282c984014c56c7e3b5239d4ef9559298d196affda3b9e751e"
+    }
+  },
+  "modelFiles": {
+    "model.int8.onnx": {
+      "bytes": 114203914,
+      "sha256": "05d793700b0b507f760c183c0e39bdd6a97b43d32fdc7bf7b54a5179f1b11222"
+    },
+    "voices.bin": {
+      "bytes": 53790720,
+      "sha256": "e64a5a581d8c2a350d848f51c3121657cd83aa07ed6109172177345874a7244c"
+    },
+    "tokens.txt": {
+      "bytes": 1111,
+      "sha256": "931ab2df2400cd65d580a22402024c2347ced8ae9ea300e545144b1aacc48e14"
+    },
+    "lexicon-zh.txt": {
+      "bytes": 2120131,
+      "sha256": "fea060803db3e59193987f1a3436f56917bda09f3b3595b6588e46ae60cebf93"
+    }
+  }
+}

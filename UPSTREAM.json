@@ -1,0 +1,120 @@
+{
+  "sdk": {
+    "license": "Apache-2.0",
+    "trainedModel": false,
+    "nativeRecompilePerformed": false
+  },
+  "architecturalReference": {
+    "repository": "https://github.com/feworker/tiny-voca-web-sdk",
+    "commit": "c2ba7330904e91e80c6ab8fdf4576a6d8e0b017e",
+    "relationship": "Architectural reference only; no changes to that repository"
+  },
+  "sherpaOnnx": {
+    "repository": "https://github.com/k2-fsa/sherpa-onnx",
+    "version": "v2.0.3",
+    "commit": "38016c6e0622e90bf417c35e8b47e0eb805af417",
+    "archive": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-wasm-simd-2.0.3-vits-piper-en_US-libritts_r-medium.tar.bz2",
+    "archiveBytes": 85574986,
+    "archiveSha256": "f1ea2ea0389832304555593e7799d2567fc0d794c36d8cccb857d993d78fbccb",
+    "selectedFiles": [
+      "sherpa-onnx-wasm-main-tts.js",
+      "sherpa-onnx-wasm-main-tts.wasm",
+      "sherpa-onnx-tts.js"
+    ],
+    "transformation": "prepare.cjs removes only the English data-preload block between expectedDataFileDownloads and var arguments_=[]; unmodified matching bindings and WASM are retained",
+    "outputHashes": "resource-lock.json#/runtime",
+    "runtime": "single-thread wasm32 SIMD, initial WASM memory 512 MiB, growable; no SharedArrayBuffer requirement",
+    "notExtracted": [
+      "English ONNX model",
+      ".data archive",
+      "piper-phonemize",
+      "espeak resources"
+    ],
+    "runtimeRedistributionStatus": "pending exact ONNX Runtime prebuilt source and notices"
+  },
+  "kokoro": {
+    "repository": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+    "revision": "01e7505bd6a7a2ac4975463114c3a7650a9f7218",
+    "license": "Apache-2.0, as stated in the pinned model card",
+    "modelCard": "licenses/kokoro-model-card.md",
+    "exportArchive": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+    "exportArchiveBytes": 147052523,
+    "exportArchiveSha256": "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c",
+    "exporter": "k2-fsa/sherpa-onnx upstream model package",
+    "modelType": "Kokoro multilingual INT8 v1.1-zh",
+    "sampleRate": 24000,
+    "upstreamSpeakers": 103,
+    "sdkVoiceMap": { "zf_001": 3, "zf_002": 4, "zm_010": 59 },
+    "voiceBankSliced": false,
+    "fileHashes": "resource-lock.json#/modelFiles",
+    "selectedTensorSourceHashes": {
+      "zf_001": "0a89ec12bb93fb9c74077924daf02568baad64e1f869389f5aaee01a386035f8",
+      "zf_002": "452f96e1e3c20b14b228b5336a8d7e833b105f837d98ef53b4ddfce18eed39bf",
+      "zm_010": "73b088f7e0dc47adca4d6a642ee68843df90ff56ec2800c29d96609989d6de0a"
+    },
+    "lexiconStatus": "caller-supplied; standalone redistribution license unverified; never included in release assets",
+    "excludedResources": [
+      "espeak-ng-data",
+      "dict",
+      "phone-zh.fst",
+      "number-zh.fst",
+      "date-zh.fst"
+    ]
+  },
+  "nativeDependencyReferences": [
+    {
+      "name": "onnxruntime-wasm-static_lib-simd",
+      "version": "1.28.2",
+      "archive": "https://github.com/csukuangfj/onnxruntime-libs/releases/download/v1.28.2/onnxruntime-wasm-static_lib-simd-1.28.2.zip",
+      "bytes": 14965744,
+      "sha256": "88688849b67fed9ca0e9fb2bf92ce19a5def9e8c2c8c2df34eb235d25893232a",
+      "sourceCommit": null,
+      "matchingNotices": null,
+      "status": "archive hash verified; exact source/notices not established"
+    },
+    {
+      "name": "kaldifst",
+      "version": "1.9.0",
+      "source": "https://github.com/k2-fsa/kaldifst/tree/v1.9.0",
+      "license": "Apache-2.0 reference"
+    },
+    {
+      "name": "OpenFST",
+      "version": "1.8.5-2026-07-09",
+      "source": "https://github.com/csukuangfj/openfst/tree/v1.8.5-2026-07-09",
+      "license": "Apache-2.0 reference"
+    },
+    {
+      "name": "kaldi-native-fbank",
+      "version": "1.23.1",
+      "source": "https://github.com/csukuangfj/kaldi-native-fbank/tree/v1.23.1",
+      "license": "Apache-2.0 reference"
+    },
+    {
+      "name": "kaldi_native_io",
+      "version": "1.23.2",
+      "source": "https://github.com/csukuangfj/kaldi_native_io/tree/v1.23.2",
+      "license": "Apache-2.0 reference"
+    },
+    {
+      "name": "Eigen",
+      "version": "5.0.1",
+      "source": "https://gitlab.com/libeigen/eigen/-/tree/5.0.1",
+      "license": "MPL-2.0 reference; unmodified source available upstream"
+    },
+    {
+      "name": "Emscripten",
+      "version": "4.0.23 (upstream documented toolchain)",
+      "source": "https://github.com/emscripten-core/emscripten/tree/4.0.23",
+      "license": "MIT/NCSA reference"
+    }
+  ],
+  "ui": {
+    "framework": "React + TypeScript, esbuild static SPA, Tailwind CSS",
+    "shadcnReferenceCommit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+    "shadcnButtonReference": "https://github.com/shadcn-ui/ui/blob/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/apps/v4/registry/new-york-v4/ui/button.tsx",
+    "adaptations": "Tailwind v3 integration, native button/textarea, forwarded refs, CVA variants, 36px desktop/44px touch targets, token-based selected voice variant; no asChild API needed",
+    "dependencyLock": "package-lock.json",
+    "thirdPartyNotices": "licenses/"
+  }
+}

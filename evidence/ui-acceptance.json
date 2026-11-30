@@ -1,0 +1,293 @@
+{
+  "browser": "158.0.8127.37",
+  "mode": "real Chrome headless, audio muted",
+  "checks": [
+    {
+      "name": "Chinese title/lang",
+      "ok": true
+    },
+    {
+      "name": "disabled before load",
+      "ok": true
+    },
+    {
+      "name": "real native keyboard focus ring",
+      "ok": true
+    },
+    {
+      "name": "keyboard selects second voice with check",
+      "ok": true
+    },
+    {
+      "name": "layout 1280",
+      "ok": true
+    },
+    {
+      "name": "layout 1024",
+      "ok": true
+    },
+    {
+      "name": "layout 768",
+      "ok": true
+    },
+    {
+      "name": "inner textarea keyboard scrolling",
+      "ok": true
+    },
+    {
+      "name": "390px mobile layout and 44px touch targets",
+      "ok": true
+    },
+    {
+      "name": "root overscroll disabled",
+      "ok": true
+    },
+    {
+      "name": "contrast light foregroundCard",
+      "ok": true
+    },
+    {
+      "name": "contrast light mutedCard",
+      "ok": true
+    },
+    {
+      "name": "contrast light primaryCard",
+      "ok": true
+    },
+    {
+      "name": "contrast light primaryAccent",
+      "ok": true
+    },
+    {
+      "name": "contrast light primaryButton",
+      "ok": true
+    },
+    {
+      "name": "contrast light destructiveCard",
+      "ok": true
+    },
+    {
+      "name": "contrast dark foregroundCard",
+      "ok": true
+    },
+    {
+      "name": "contrast dark mutedCard",
+      "ok": true
+    },
+    {
+      "name": "contrast dark primaryCard",
+      "ok": true
+    },
+    {
+      "name": "contrast dark primaryAccent",
+      "ok": true
+    },
+    {
+      "name": "contrast dark primaryButton",
+      "ok": true
+    },
+    {
+      "name": "contrast dark destructiveCard",
+      "ok": true
+    },
+    {
+      "name": "dark card lifted from background",
+      "ok": true
+    },
+    {
+      "name": "transparent scrollbar thumb",
+      "ok": true
+    },
+    {
+      "name": "reduced motion disables transitions",
+      "ok": true
+    },
+    {
+      "name": "print hides chrome and editable textarea",
+      "ok": true
+    },
+    {
+      "name": "wrong resource hashes show a Chinese error",
+      "ok": true
+    },
+    {
+      "name": "loading disables editing but enables stop",
+      "ok": true
+    },
+    {
+      "name": "stop during loading reports cancellation",
+      "ok": true
+    },
+    {
+      "name": "real seven-File load enables reading",
+      "ok": true
+    },
+    {
+      "name": "no audio context or playback at load",
+      "ok": true
+    },
+    {
+      "name": "works without cross-origin isolation",
+      "ok": true
+    },
+    {
+      "name": "UI stops inference or active playback",
+      "ok": true
+    },
+    {
+      "name": "real muted Web Audio plays nonzero 24 kHz generated PCM after offline cancel/reuse",
+      "ok": true
+    },
+    {
+      "name": "no implicit external HTTP requests",
+      "ok": true
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "buttons": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "buttons": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "buttons": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "coarse": true,
+      "overscroll": "none",
+      "buttons": [
+        {
+          "label": "选择本地文件",
+          "height": 44
+        },
+        {
+          "label": "加载模型",
+          "height": 44
+        },
+        {
+          "label": "女声一 zf_001",
+          "height": 44
+        },
+        {
+          "label": "女声二 zf_002",
+          "height": 44
+        },
+        {
+          "label": "男声一 zm_010",
+          "height": 44
+        },
+        {
+          "label": "朗读",
+          "height": 44
+        },
+        {
+          "label": "停止",
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "contrast": {
+    "light": {
+      "foregroundCard": 15.726391695796165,
+      "mutedCard": 6.584334176628028,
+      "primaryCard": 6.027634531365753,
+      "primaryAccent": 5.331599754804526,
+      "primaryButton": 6.027634531365753,
+      "destructiveCard": 7.017244351525118,
+      "background": [
+        246,
+        247,
+        249
+      ],
+      "card": [
+        255,
+        255,
+        255
+      ]
+    },
+    "dark": {
+      "foregroundCard": 14.249107960567784,
+      "mutedCard": 7.61578844710896,
+      "primaryCard": 9.719017077078096,
+      "primaryAccent": 6.982974686981565,
+      "primaryButton": 11.399078232306561,
+      "destructiveCard": 5.68091780262769,
+      "background": [
+        18,
+        21,
+        28
+      ],
+      "card": [
+        31,
+        36,
+        45
+      ]
+    }
+  },
+  "requests": [
+    "http://127.0.0.1:8769/site/index.html",
+    "http://127.0.0.1:8769/site/app.css",
+    "http://127.0.0.1:8769/site/app.js",
+    "http://127.0.0.1:8769/site/favicon.svg",
+    "http://127.0.0.1:8769/site/sdk/worker.js",
+    "blob:http://127.0.0.1:8769/bb70efa0-733c-450f-914d-efa6d94acd30",
+    "blob:http://127.0.0.1:8769/bb70efa0-733c-450f-914d-efa6d94acd30",
+    "blob:http://127.0.0.1:8769/bb70efa0-733c-450f-914d-efa6d94acd30",
+    "blob:http://127.0.0.1:8769/5f79d32b-7892-468c-b7bb-73a8b582c881",
+    "blob:http://127.0.0.1:8769/148f37d5-1a1a-4c0f-a2cc-23c90dc0eae2",
+    "http://127.0.0.1:8769/site/favicon.svg"
+  ],
+  "focus": {
+    "id": "text",
+    "visible": true,
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb(16, 112, 89) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+  },
+  "innerScroll": {
+    "scrollTop": 298,
+    "scrollHeight": 1636,
+    "clientHeight": 158,
+    "selectionStart": 100
+  },
+  "scrollbar": "rgba(0, 0, 0, 0)",
+  "networkBlocked": true,
+  "audio": {
+    "samples": 15294,
+    "sampleRate": 24000,
+    "nonzero": true
+  },
+  "state": "passed"
+}

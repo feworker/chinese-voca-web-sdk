@@ -1,0 +1,38 @@
+{
+  "sherpa-onnx.txt": {
+    "url": "https://raw.githubusercontent.com/k2-fsa/sherpa-onnx/38016c6e0622e90bf417c35e8b47e0eb805af417/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "kaldifst.txt": {
+    "url": "https://raw.githubusercontent.com/k2-fsa/kaldifst/v1.9.0/LICENSE",
+    "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d"
+  },
+  "openfst.txt": {
+    "url": "https://raw.githubusercontent.com/csukuangfj/openfst/v1.8.5-2026-07-09/COPYING",
+    "sha256": "4300529197035fd3452350718a0b8cee984e9412c9932d7f35fcde849fc97a4b"
+  },
+  "kaldi-native-fbank.txt": {
+    "url": "https://raw.githubusercontent.com/csukuangfj/kaldi-native-fbank/v1.23.1/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "kaldi-native-io.txt": {
+    "url": "https://raw.githubusercontent.com/csukuangfj/kaldi_native_io/v1.23.2/LICENSE",
+    "sha256": "a682d6efd1ee5dee08a8e405c233c2c198ea70ae0718129daa83ab58cfe31c5d"
+  },
+  "emscripten.txt": {
+    "url": "https://raw.githubusercontent.com/emscripten-core/emscripten/4.0.23/LICENSE",
+    "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86"
+  },
+  "eigen-MPL-2.0.txt": {
+    "url": "https://raw.githubusercontent.com/eigenteam/eigen-git-mirror/master/COPYING.MPL2",
+    "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+  },
+  "kokoro-model-card.md": {
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh/raw/01e7505bd6a7a2ac4975463114c3a7650a9f7218/README.md",
+    "sha256": "02ed578bdd24c42f3e4ed0d88d33e923365b41e6a37e86d3a5055f75d456f8e6"
+  },
+  "shadcn-ui.txt": {
+    "url": "https://raw.githubusercontent.com/shadcn-ui/ui/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4/LICENSE.md",
+    "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+  }
+}

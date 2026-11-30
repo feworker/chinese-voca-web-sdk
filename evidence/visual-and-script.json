@@ -1,0 +1,53 @@
+{
+  "browser": "158.0.8127.37",
+  "dark": {
+    "card": "rgb(31, 36, 45)",
+    "buttons": [
+      {
+        "label": "选择本地文件",
+        "color": "rgb(243, 245, 247)",
+        "background": "rgb(31, 36, 45)"
+      },
+      {
+        "label": "加载模型",
+        "color": "rgb(18, 21, 28)",
+        "background": "rgb(108, 224, 197)"
+      },
+      {
+        "label": "女声一 zf_001",
+        "color": "rgb(108, 224, 197)",
+        "background": "rgb(38, 64, 58)"
+      },
+      {
+        "label": "女声二 zf_002",
+        "color": "rgb(243, 245, 247)",
+        "background": "rgb(31, 36, 45)"
+      },
+      {
+        "label": "男声一 zm_010",
+        "color": "rgb(243, 245, 247)",
+        "background": "rgb(31, 36, 45)"
+      },
+      {
+        "label": "朗读",
+        "color": "rgb(18, 21, 28)",
+        "background": "rgb(108, 224, 197)"
+      },
+      {
+        "label": "停止",
+        "color": "rgb(243, 245, 247)",
+        "background": "rgb(31, 36, 45)"
+      }
+    ]
+  },
+  "script": {
+    "constructor": "function",
+    "voices": [
+      3,
+      4,
+      59
+    ],
+    "state": "idle"
+  },
+  "passed": true
+}

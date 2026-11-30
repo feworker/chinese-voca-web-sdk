@@ -1,0 +1,52 @@
+{
+  "input": "今天阳光很好，我们一起去公园散步。你想先看花，还是先去湖边？",
+  "speed": 1,
+  "browser": "158.0.8127.37",
+  "samples": [
+    {
+      "name": "sentence-baseline",
+      "voice": "zf_001",
+      "mode": "sentence",
+      "segments": [
+        "今天阳光很好，我们一起去公园散步。",
+        "你想先看花，还是先去湖边？"
+      ],
+      "samples": 164926,
+      "sampleRate": 24000,
+      "elapsedMs": 20726.399999976158,
+      "peak": 0.42120233178138733,
+      "sameFrontend": true,
+      "offline": true
+    },
+    {
+      "name": "paragraph-context",
+      "voice": "zf_001",
+      "mode": "paragraph",
+      "segments": [
+        "今天阳光很好，我们一起去公园散步。你想先看花，还是先去湖边？"
+      ],
+      "samples": 165040,
+      "sampleRate": 24000,
+      "elapsedMs": 20982.100000023842,
+      "peak": 0.4313717484474182,
+      "sameFrontend": true,
+      "offline": true
+    },
+    {
+      "name": "alternate-voice",
+      "voice": "zm_010",
+      "mode": "sentence",
+      "segments": [
+        "今天阳光很好，我们一起去公园散步。",
+        "你想先看花，还是先去湖边？"
+      ],
+      "samples": 164722,
+      "sampleRate": 24000,
+      "elapsedMs": 21126.100000023842,
+      "peak": 0.4886484444141388,
+      "sameFrontend": true,
+      "offline": true
+    }
+  ],
+  "naturalness": "Not evaluated: requires human listening; functional success does not establish naturalness."
+}

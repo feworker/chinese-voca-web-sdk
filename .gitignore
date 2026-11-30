@@ -1,0 +1,14 @@
+node_modules/
+private-model/
+runtime/
+dist/
+site/
+*.tar.bz2
+*.zip
+.runtime-extract/
+sherpa-onnx-wasm-*/
+release-assets/
+.DS_Store
+probe.cjs
+probe.html
+probe-worker.js
