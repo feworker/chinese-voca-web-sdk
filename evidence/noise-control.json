@@ -1,0 +1,140 @@
+{
+  "mode": "Real offline browser inference, diagnostic Worker only; resource hashes unchanged",
+  "speed": 1,
+  "segmentation": "Explicit fixed diagnostic word groups; follows Misaki v1.1 separator convention, not a complete Misaki G2P port",
+  "samples": [
+    {
+      "file": "evidence/noise-control.wav",
+      "text": "我们一起去公园散步。",
+      "mode": "word-boundaries",
+      "voice": "zf_001",
+      "tokens": [
+        "我",
+        "3",
+        "ㄇ",
+        "ㄣ",
+        "5",
+        "/",
+        "ㄧ",
+        "4",
+        "ㄑ",
+        "ㄧ",
+        "3",
+        "/",
+        "ㄑ",
+        "ㄩ",
+        "4",
+        "/",
+        "ㄍ",
+        "中",
+        "1",
+        "元",
+        "2",
+        "/",
+        "ㄙ",
+        "ㄢ",
+        "4",
+        "ㄅ",
+        "ㄨ",
+        "4",
+        "."
+      ],
+      "phonemes": "我3ㄇㄣ5/ㄧ4ㄑㄧ3/ㄑㄩ4/ㄍ中1元2/ㄙㄢ4ㄅㄨ4.",
+      "matches": [
+        {
+          "word": "我们",
+          "phones": [
+            "我",
+            "3",
+            "ㄇ",
+            "ㄣ",
+            "5"
+          ]
+        },
+        {
+          "word": "一起",
+          "phones": [
+            "ㄧ",
+            "4",
+            "ㄑ",
+            "ㄧ",
+            "3"
+          ]
+        },
+        {
+          "word": "去",
+          "phones": [
+            "ㄑ",
+            "ㄩ",
+            "4"
+          ]
+        },
+        {
+          "word": "公园",
+          "phones": [
+            "ㄍ",
+            "中",
+            "1",
+            "元",
+            "2"
+          ]
+        },
+        {
+          "word": "散步",
+          "phones": [
+            "ㄙ",
+            "ㄢ",
+            "4",
+            "ㄅ",
+            "ㄨ",
+            "4"
+          ]
+        }
+      ],
+      "separators": [
+        5,
+        11,
+        15,
+        21
+      ],
+      "tokenIdsWithPad": [
+        0,
+        168,
+        169,
+        37,
+        121,
+        170,
+        7,
+        127,
+        173,
+        91,
+        127,
+        169,
+        7,
+        91,
+        137,
+        173,
+        7,
+        79,
+        155,
+        171,
+        175,
+        172,
+        7,
+        98,
+        117,
+        173,
+        30,
+        134,
+        173,
+        4,
+        0
+      ],
+      "trace": [],
+      "samples": 49209,
+      "sampleRate": 24000,
+      "elapsedMs": 6401.700000047684,
+      "peak": 0.44078874588012695
+    }
+  ]
+}
