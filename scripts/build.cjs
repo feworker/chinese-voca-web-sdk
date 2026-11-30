@@ -70,6 +70,24 @@ async function build() {
     fs.copyFileSync("ui/" + name, "site/" + name);
   fs.copyFileSync("resource-lock.json", "site/resource-lock.json");
   fs.cpSync("dist", "site/sdk", { recursive: true });
+  // Publish only these already-public listening samples, not the evidence tree.
+  fs.mkdirSync("site/evidence", { recursive: true });
+  for (const name of [
+    "sentence-baseline.wav",
+    "paragraph-context.wav",
+    "alternate-voice.wav",
+  ]) {
+    const destination = path.join("site/evidence", name);
+    fs.copyFileSync(path.join("evidence", name), destination);
+    // Build regression guard: missing samples or HTML/error bodies fail CI.
+    const wav = fs.readFileSync(destination);
+    if (
+      wav.length < 44 ||
+      wav.toString("ascii", 0, 4) !== "RIFF" ||
+      wav.toString("ascii", 8, 12) !== "WAVE"
+    )
+      throw Error(`Invalid published WAV sample: ${name}`);
+  }
   if (process.env.INCLUDE_LOCAL_RUNTIME === "1" && fs.existsSync("runtime"))
     fs.cpSync("runtime", "site/runtime", { recursive: true });
   else fs.rmSync("site/runtime", {recursive:true,force:true});
